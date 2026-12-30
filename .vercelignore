@@ -1,0 +1,10 @@
+# Vercel CLI uploads everything not ignored. Never upload the local
+# node_modules (Windows shims without +x break the Linux builder) or
+# local build output / archives.
+node_modules
+dist
+.vercel
+*.zip
+*.rar
+*.7z
+scripts
